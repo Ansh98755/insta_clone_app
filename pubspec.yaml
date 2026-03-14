@@ -1,0 +1,25 @@
+name: instagram_feed
+description: "A new Flutter project."
+publish_to: 'none' 
+
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^8.1.6
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  equatable: ^2.0.5
+  timeago: ^3.6.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
